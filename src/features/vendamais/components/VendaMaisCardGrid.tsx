@@ -42,7 +42,7 @@ function EstudoCard({ estudo, index, onClick }: { estudo: EstudoDoDia; index: nu
     <button
       onClick={onClick}
       className="group relative w-full rounded-2xl overflow-hidden text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#6C4CF0]"
-      style={{ aspectRatio: '2/3', background: `linear-gradient(145deg, ${p.from} 0%, ${p.to} 100%)` }}
+      style={{ aspectRatio: '1/1', background: `linear-gradient(145deg, ${p.from} 0%, ${p.to} 100%)` }}
     >
       {/* Decoração geométrica */}
       <div
@@ -59,9 +59,9 @@ function EstudoCard({ estudo, index, onClick }: { estudo: EstudoDoDia; index: nu
       />
 
       {/* Hero word */}
-      <div className="absolute top-5 left-5 right-5">
+      <div className="absolute top-3 left-3 right-3">
         <span
-          className="text-2xl font-black leading-none tracking-tight opacity-25 select-none"
+          className="text-lg font-black leading-none tracking-tight opacity-25 select-none"
           style={{ color: p.accent }}
         >
           {hero}
@@ -99,13 +99,13 @@ function TaticaCard({ tatica, index, onClick }: { tatica: TaticaRapida; index: n
     <button
       onClick={onClick}
       className="group relative w-full rounded-2xl overflow-hidden text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D97706]"
-      style={{ aspectRatio: '2/3', background: `linear-gradient(145deg, ${p.from} 0%, ${p.to} 100%)` }}
+      style={{ aspectRatio: '1/1', background: `linear-gradient(145deg, ${p.from} 0%, ${p.to} 100%)` }}
     >
       <div className="absolute -top-6 -right-6 w-28 h-28 rounded-full opacity-20" style={{ background: p.accent }} />
       <div className="absolute bottom-16 -left-8 w-20 h-20 rounded-full opacity-15" style={{ background: p.accent }} />
 
       <div className="absolute top-5 left-5">
-        <span className="text-3xl opacity-30">{tatica.emoji}</span>
+        <span className="text-2xl opacity-30">{tatica.emoji}</span>
       </div>
 
       <div
@@ -139,7 +139,7 @@ function CasoCard({ caso, index, onClick }: { caso: CasoGrandeMarca; index: numb
     <button
       onClick={onClick}
       className="group relative w-full rounded-2xl overflow-hidden text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#10B981]"
-      style={{ aspectRatio: '2/3', background: `linear-gradient(145deg, ${p.from} 0%, ${p.to} 100%)` }}
+      style={{ aspectRatio: '1/1', background: `linear-gradient(145deg, ${p.from} 0%, ${p.to} 100%)` }}
     >
       <div className="absolute -top-8 -right-8 w-36 h-36 rounded-full opacity-20" style={{ background: p.accent }} />
       <div className="absolute -bottom-6 -left-6 w-28 h-28 rounded-full opacity-15" style={{ background: p.accent }} />
@@ -147,7 +147,7 @@ function CasoCard({ caso, index, onClick }: { caso: CasoGrandeMarca; index: numb
       {/* Inicial da marca como elemento visual */}
       <div className="absolute top-4 left-5">
         <span
-          className="text-5xl font-black opacity-20 leading-none select-none"
+          className="text-3xl font-black opacity-20 leading-none select-none"
           style={{ color: p.accent }}
         >
           {inicial}
@@ -181,7 +181,7 @@ function StatCard({ stat, index, onClick }: { stat: EstatisticaVenda; index: num
     <button
       onClick={onClick}
       className="group relative w-full rounded-2xl overflow-hidden text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6]"
-      style={{ aspectRatio: '2/3', background: `linear-gradient(145deg, ${p.from} 0%, ${p.to} 100%)` }}
+      style={{ aspectRatio: '1/1', background: `linear-gradient(145deg, ${p.from} 0%, ${p.to} 100%)` }}
     >
       <div className="absolute -top-10 -right-10 w-40 h-40 rounded-full opacity-15" style={{ background: p.accent }} />
       <div className="absolute -bottom-8 -left-8 w-32 h-32 rounded-full opacity-10" style={{ background: p.accent }} />
@@ -189,7 +189,7 @@ function StatCard({ stat, index, onClick }: { stat: EstatisticaVenda; index: num
       {/* Número como herói absoluto */}
       <div className="absolute top-0 left-0 right-0 bottom-0 flex flex-col items-center justify-center px-4 gap-1">
         <span
-          className="text-xl font-black text-center leading-none"
+          className="text-base font-black text-center leading-none"
           style={{ color: p.accent }}
         >
           {stat.numero}
