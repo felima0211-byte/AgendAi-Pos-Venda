@@ -42,7 +42,7 @@ function EstudoCard({ estudo, index, onClick }: { estudo: EstudoDoDia; index: nu
     <button
       onClick={onClick}
       className="group relative w-full rounded-2xl overflow-hidden text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#6C4CF0]"
-      style={{ aspectRatio: '3/4', background: `linear-gradient(145deg, ${p.from} 0%, ${p.to} 100%)` }}
+      style={{ aspectRatio: '2/3', background: `linear-gradient(145deg, ${p.from} 0%, ${p.to} 100%)` }}
     >
       {/* Decoração geométrica */}
       <div
@@ -61,7 +61,7 @@ function EstudoCard({ estudo, index, onClick }: { estudo: EstudoDoDia; index: nu
       {/* Hero word */}
       <div className="absolute top-5 left-5 right-5">
         <span
-          className="text-4xl font-black leading-none tracking-tight opacity-25 select-none"
+          className="text-2xl font-black leading-none tracking-tight opacity-25 select-none"
           style={{ color: p.accent }}
         >
           {hero}
@@ -75,11 +75,11 @@ function EstudoCard({ estudo, index, onClick }: { estudo: EstudoDoDia; index: nu
       />
 
       {/* Conteúdo */}
-      <div className="absolute bottom-0 left-0 right-0 p-4">
-        <p className="text-white font-semibold text-sm leading-snug line-clamp-3 mb-2">
+      <div className="absolute bottom-0 left-0 right-0 p-2.5">
+        <p className="text-white font-semibold text-[11px] leading-snug line-clamp-2 mb-1.5">
           {estudo.titulo}
         </p>
-        <p className="text-white/50 text-[10px] font-medium tracking-wide uppercase truncate">
+        <p className="text-white/50 text-[9px] font-medium tracking-wide uppercase truncate">
           {fonte}
         </p>
       </div>
@@ -99,13 +99,13 @@ function TaticaCard({ tatica, index, onClick }: { tatica: TaticaRapida; index: n
     <button
       onClick={onClick}
       className="group relative w-full rounded-2xl overflow-hidden text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D97706]"
-      style={{ aspectRatio: '3/4', background: `linear-gradient(145deg, ${p.from} 0%, ${p.to} 100%)` }}
+      style={{ aspectRatio: '2/3', background: `linear-gradient(145deg, ${p.from} 0%, ${p.to} 100%)` }}
     >
       <div className="absolute -top-6 -right-6 w-28 h-28 rounded-full opacity-20" style={{ background: p.accent }} />
       <div className="absolute bottom-16 -left-8 w-20 h-20 rounded-full opacity-15" style={{ background: p.accent }} />
 
       <div className="absolute top-5 left-5">
-        <span className="text-5xl opacity-30">{tatica.emoji}</span>
+        <span className="text-3xl opacity-30">{tatica.emoji}</span>
       </div>
 
       <div
@@ -113,8 +113,8 @@ function TaticaCard({ tatica, index, onClick }: { tatica: TaticaRapida; index: n
         style={{ background: `linear-gradient(to top, ${p.from}F5 0%, ${p.from}70 40%, transparent 65%)` }}
       />
 
-      <div className="absolute bottom-0 left-0 right-0 p-4">
-        <p className="text-white font-semibold text-sm leading-snug line-clamp-3 mb-2">
+      <div className="absolute bottom-0 left-0 right-0 p-2.5">
+        <p className="text-white font-semibold text-[11px] leading-snug line-clamp-2 mb-1.5">
           {preview}
         </p>
         <span
@@ -139,7 +139,7 @@ function CasoCard({ caso, index, onClick }: { caso: CasoGrandeMarca; index: numb
     <button
       onClick={onClick}
       className="group relative w-full rounded-2xl overflow-hidden text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#10B981]"
-      style={{ aspectRatio: '3/4', background: `linear-gradient(145deg, ${p.from} 0%, ${p.to} 100%)` }}
+      style={{ aspectRatio: '2/3', background: `linear-gradient(145deg, ${p.from} 0%, ${p.to} 100%)` }}
     >
       <div className="absolute -top-8 -right-8 w-36 h-36 rounded-full opacity-20" style={{ background: p.accent }} />
       <div className="absolute -bottom-6 -left-6 w-28 h-28 rounded-full opacity-15" style={{ background: p.accent }} />
@@ -147,7 +147,7 @@ function CasoCard({ caso, index, onClick }: { caso: CasoGrandeMarca; index: numb
       {/* Inicial da marca como elemento visual */}
       <div className="absolute top-4 left-5">
         <span
-          className="text-7xl font-black opacity-20 leading-none select-none"
+          className="text-5xl font-black opacity-20 leading-none select-none"
           style={{ color: p.accent }}
         >
           {inicial}
@@ -159,7 +159,7 @@ function CasoCard({ caso, index, onClick }: { caso: CasoGrandeMarca; index: numb
         style={{ background: `linear-gradient(to top, ${p.from}F5 0%, ${p.from}75 40%, transparent 65%)` }}
       />
 
-      <div className="absolute bottom-0 left-0 right-0 p-4">
+      <div className="absolute bottom-0 left-0 right-0 p-2.5">
         <p className="text-white/60 text-[10px] font-bold uppercase tracking-wider mb-1">
           {caso.segmento}
         </p>
@@ -181,7 +181,7 @@ function StatCard({ stat, index, onClick }: { stat: EstatisticaVenda; index: num
     <button
       onClick={onClick}
       className="group relative w-full rounded-2xl overflow-hidden text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6]"
-      style={{ aspectRatio: '3/4', background: `linear-gradient(145deg, ${p.from} 0%, ${p.to} 100%)` }}
+      style={{ aspectRatio: '2/3', background: `linear-gradient(145deg, ${p.from} 0%, ${p.to} 100%)` }}
     >
       <div className="absolute -top-10 -right-10 w-40 h-40 rounded-full opacity-15" style={{ background: p.accent }} />
       <div className="absolute -bottom-8 -left-8 w-32 h-32 rounded-full opacity-10" style={{ background: p.accent }} />
@@ -189,7 +189,7 @@ function StatCard({ stat, index, onClick }: { stat: EstatisticaVenda; index: num
       {/* Número como herói absoluto */}
       <div className="absolute top-0 left-0 right-0 bottom-0 flex flex-col items-center justify-center px-4 gap-1">
         <span
-          className="text-3xl font-black text-center leading-none"
+          className="text-xl font-black text-center leading-none"
           style={{ color: p.accent }}
         >
           {stat.numero}
@@ -201,7 +201,7 @@ function StatCard({ stat, index, onClick }: { stat: EstatisticaVenda; index: num
         style={{ background: `linear-gradient(to top, ${p.from}F5 0%, ${p.from}60 35%, transparent 60%)` }}
       />
 
-      <div className="absolute bottom-0 left-0 right-0 p-4">
+      <div className="absolute bottom-0 left-0 right-0 p-2.5">
         <p className="text-white text-xs leading-snug line-clamp-3 font-medium">
           {stat.descricao}
         </p>
@@ -316,7 +316,7 @@ export function VendaMaisCardGrid({ estudos, taticas, casos, stats }: VendaMaisC
       {/* APRENDIZADO */}
       <section>
         <SectionLabel icon={<BookOpen size={13} />} label="Aprendizado do momento" color="#6C4CF0" />
-        <div className="grid grid-cols-2 gap-2.5">
+        <div className="grid grid-cols-3 gap-2">
           {estudos.slice(0, 4).map((e, i) => (
             <EstudoCard
               key={i}
@@ -331,7 +331,7 @@ export function VendaMaisCardGrid({ estudos, taticas, casos, stats }: VendaMaisC
       {/* ESTRATÉGIAS */}
       <section>
         <SectionLabel icon={<Zap size={13} />} label="Estratégias práticas" color="#D97706" />
-        <div className="grid grid-cols-2 gap-2.5">
+        <div className="grid grid-cols-3 gap-2">
           {taticas.slice(0, 4).map((t, i) => (
             <TaticaCard
               key={i}
@@ -346,7 +346,7 @@ export function VendaMaisCardGrid({ estudos, taticas, casos, stats }: VendaMaisC
       {/* GRANDES MARCAS */}
       <section>
         <SectionLabel icon={<TrendingUp size={13} />} label="Como as grandes marcas fazem" color="#10B981" />
-        <div className="grid grid-cols-2 gap-2.5">
+        <div className="grid grid-cols-3 gap-2">
           {casos.slice(0, 4).map((c, i) => (
             <CasoCard
               key={i}
@@ -361,7 +361,7 @@ export function VendaMaisCardGrid({ estudos, taticas, casos, stats }: VendaMaisC
       {/* DADOS */}
       <section>
         <SectionLabel icon={<BarChart2 size={13} />} label="Dados para afiar seu conhecimento" color="#3B82F6" />
-        <div className="grid grid-cols-2 gap-2.5">
+        <div className="grid grid-cols-3 gap-2">
           {stats.slice(0, 4).map((s, i) => (
             <StatCard
               key={i}
