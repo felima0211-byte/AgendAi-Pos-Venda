@@ -29,11 +29,8 @@ export function MessageGeneratorSheet({
     if (open) {
       setType(defaultType)
       reset()
-      // Auto-gera quando vem de um lembrete ou do pós-venda
-      setTimeout(() => generate(defaultType, reminderId), 100)
     }
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [open])
+  }, [open, defaultType, reset])
 
   if (!open) return null
 
