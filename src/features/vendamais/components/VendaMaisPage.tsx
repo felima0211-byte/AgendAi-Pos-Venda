@@ -1,9 +1,11 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { Zap, X } from 'lucide-react'
+import { Zap, X, ChevronLeft } from 'lucide-react'
+import { useRouter } from 'next/navigation'
 import { ESTUDOS, TATICAS, CASOS, ESTATISTICAS } from '../content'
 import { VendaMaisCardGrid } from './VendaMaisCardGrid'
+import { BottomNav } from '@/components/layout/BottomNav'
 
 const TUTORIAL_KEY = 'vendamais_tutorial_visto'
 
@@ -162,6 +164,7 @@ export function VendaMaisPage() {
   const [casos] = useState(() => pick3Casos())
   const [stats] = useState(() => pick4Stats())
   const [showTutorial, setShowTutorial] = useState(false)
+  const router = useRouter()
 
   useEffect(() => {
     if (!localStorage.getItem(TUTORIAL_KEY)) setShowTutorial(true)
@@ -175,33 +178,45 @@ export function VendaMaisPage() {
   }, [])
 
   return (
-    <>
+    <div className="flex flex-col min-h-dvh bg-[var(--color-background)]">
       {showTutorial && (
         <TutorialPopup onClose={() => setShowTutorial(false)} />
       )}
 
-      <div className="pb-28 pt-4 px-4 space-y-5">
-        {/* Header */}
-        <div>
-          <div className="flex items-center gap-2 mb-0.5">
-            <Zap size={17} color="var(--color-primary)" />
-            <h1 className="text-lg font-bold text-[var(--color-text-primary)]">
-              Venda+
-            </h1>
+      <main className="flex-1 overflow-y-auto pb-24">
+        <div className="px-4 pt-4 pb-28 space-y-5">
+          {/* Header */}
+          <div className="flex items-center gap-3">
+            <button
+              onClick={() => router.back()}
+              className="flex items-center justify-center w-8 h-8 rounded-full bg-[var(--color-background)] border border-[var(--color-border)]"
+            >
+              <ChevronLeft size={18} className="text-[var(--color-text-secondary)]" />
+            </button>
+            <div>
+              <div className="flex items-center gap-2 mb-0.5">
+                <Zap size={17} color="var(--color-primary)" />
+                <h1 className="text-lg font-bold text-[var(--color-text-primary)]">
+                  Venda+
+                </h1>
+              </div>
+              <p className="text-xs text-[var(--color-text-tertiary)]">
+                Atualiza a cada hora
+              </p>
+            </div>
           </div>
-          <p className="text-xs text-[var(--color-text-tertiary)]">
-            Atualiza a cada hora
-          </p>
-        </div>
 
-        {/* Grid de Cards */}
-        <VendaMaisCardGrid
-          estudos={estudos}
-          taticas={taticas}
-          casos={casos}
-          stats={stats}
-        />
-      </div>
-    </>
+          {/* Grid de Cards */}
+          <VendaMaisCardGrid
+            estudos={estudos}
+            taticas={taticas}
+            casos={casos}
+            stats={stats}
+          />
+        </div>
+      </main>
+
+      <BottomNav />
+    </div>
   )
 }
